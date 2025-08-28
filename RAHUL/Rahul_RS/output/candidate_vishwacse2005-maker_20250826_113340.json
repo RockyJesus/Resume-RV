@@ -1,0 +1,108 @@
+{
+  "timestamp": "2025-08-26T11:33:40.480476",
+  "resume": {
+    "file_path": "E:\\Res_Screening Import\\Res_Screening Aug21\\uploads\\VISHWA_N_Resume.pdf",
+    "text": "VISHWA N \nSOFTWARE ENGINEER\n\n+91 9566967571\n\n217-Pallipalayam 638006\n\nvishwacse2005@gmail.com\n\nhttp://www.linkedin.com/in/vishwa-n04\n\nABOUT ME\n\nA  passionate  web  developer  with  strong  front-end  skills  in  HTML,  CSS,  JavaScript,  React,  and  Angular,\ncurrently  pursuing  a  B.E.  in  Computer  Science.  Experienced  through  multiple  internships  and  certified  in\nPython, with a strong foundation in full-stack development. Recognized for entrepreneurship, with proven\nleadership, technical proficiency, and project management abilities.\n\nEDUCATION\n\nWORK EXPERIENCE\n\nBE-CSE                             2022 - 2026\nMahendra Institute of Technology\nCGPA - 8.48\n\nSSLC                                   2019 - 2020                          \nSPB Matric Hr Sec School\nPercentage - 85.6%\n\nHSC                                   2021 - 2022                          \nSPB Matric Hr Sec School\nPercentage - 78.0%\n\nSKILL\nLANGUAGES\n\nHTML/CSS\nC/C++\nJAVA \nPYTHON\nSQL\n\nTOOLS & DEVELOPMENTS\n\nWEB DEVELOPMENT \nORACLE APEX\nFLUTTER FLOW  \n\nSOFT SKILLS \n\nCOMMUNICATION\nCRITICAL THINKING \nADAPTABILITY\nLOGICAL THINKING\n\nNAINU STARTUPS - Oracle APEX Developer Intern\n\nNOV 2024  -JAN 2025 \n\nCompleted a 2-month remote internship as an Oracle APEX Developer Intern at\nNAINU  STARTUPS,  gaining  practical  experience  in  building  and  deploying  web\napplications using Oracle APEX.\nContributed to real-world development projects by demonstrating consistency,\nproblem-solving, and effective team collaboration in a remote environment.\n\nTHE GATEWAY SOFTWARE SOLUTION  - Web Development  March 2024\n\nParticipated  in  a  hands-on  web  development  internship  at  The  Gateway  Software\nSolution,  utilizing  contemporary  front-end  and  back-end  tools  to  support  full-stack\ndevelopment.\nPlayed  a  key  role  in  optimizing  live  project  performance  and  user  experience,\napplying  analytical  thinking  and  effective  collaboration  in  a  team-based\nenvironment.\n\nTHE WEBSITE MAKERS - Java Programming \n\nMay 2024\n\nCompleted a Java development internship at The Website Makers, emphasizing\ncore Java, OOP principles, and hands-on application building.\nEngaged  in  coding,  debugging,  and  refining  Java-based  applications,  while\nstrengthening  software  engineering  practices  and  logical  problem-solving\nabilities.\n\nPROJECTS\n\nA Centralized Platform for Skill Course & Internships-  OneHub\n\nOne  Hub  is  a  centralized  web  platform  designed  to  connect  students  with  skill-\ndevelopment  courses,  career  guidance,  and  internship  opportunities.  The  platform\nintegrates  verified  course  providers  and  internship  portals  to  streamline  access  to\nessential  resources.  It  allows  users  to  create  personalized  learning  paths  and  track\ntheir progress in real time. The project aims to bridge the gap between education and\nemployability through a single, user-friendly digital solution.\n\nACHIEVEMENT\n\n\"Best Entrepreneurship Idea \"\n\nAwarded  for outstanding\ncontributions of Goat Farming ,\nMahendra Institute of\nTechnology\n\nADDITIONAL INFORMATIONS\n\nTechnical Skills: Project Management.\nLanguages: English, Tamil\nCertifications:  Advanced Diploma and Python\nProgramming (ADPP)  in CSC Institutions \n\n \n \n\f",
+    "parsed_data": {
+      "name": "VISHWA N",
+      "role": "SOFTWARE ENGINEER",
+      "contact": {
+        "phone": "+91 9566967571",
+        "address": "217-Pallipalayam 638006",
+        "email": "vishwacse2005@gmail.com",
+        "linkedin": "http://www.linkedin.com/in/vishwa-n04"
+      },
+      "about_me": "A  passionate  web  developer  with  strong  front-end  skills  in  HTML,  CSS,  JavaScript,  React,  and  Angular, currently  pursuing  a  B.E.  in  Computer  Science.  Experienced  through  multiple  internships  and  certified  in Python, with a strong foundation in full-stack development. Recognized for entrepreneurship, with proven leadership, technical proficiency, and project management abilities.",
+      "education": [
+        {
+          "degree": "WORK",
+          "year": "EXPERIENCE",
+          "institution": "BE-CSE                             2022 - 2026",
+          "grade": "Mahendra Institute of Technology"
+        },
+        {
+          "degree": "CGPA",
+          "year": "- 8.48",
+          "institution": "SSLC                                   2019 - 2020",
+          "grade": "SPB Matric Hr Sec School"
+        },
+        {
+          "degree": "Percentage",
+          "year": "- 85.6%",
+          "institution": "HSC                                   2021 - 2022",
+          "grade": "SPB Matric Hr Sec School"
+        }
+      ],
+      "skills_languages": [
+        "LANGUAGES",
+        "HTML/CSS",
+        "C/C++",
+        "JAVA",
+        "PYTHON",
+        "SQL"
+      ],
+      "tools_and_development": [
+        "WEB DEVELOPMENT",
+        "ORACLE APEX",
+        "FLUTTER FLOW",
+        "SOFT SKILLS",
+        "COMMUNICATION",
+        "CRITICAL THINKING",
+        "ADAPTABILITY",
+        "LOGICAL THINKING",
+        "NAINU STARTUPS - Oracle APEX Developer Intern",
+        "NOV 2024  -JAN 2025",
+        "Completed a 2-month remote internship as an Oracle APEX Developer Intern at",
+        "NAINU  STARTUPS,  gaining  practical  experience  in  building  and  deploying  web",
+        "applications using Oracle APEX.",
+        "Contributed to real-world development projects by demonstrating consistency,",
+        "problem-solving, and effective team collaboration in a remote environment.",
+        "THE GATEWAY SOFTWARE SOLUTION  - Web Development  March 2024",
+        "Participated  in  a  hands-on  web  development  internship  at  The  Gateway  Software",
+        "Solution,  utilizing  contemporary  front-end  and  back-end  tools  to  support  full-stack",
+        "development.",
+        "Played  a  key  role  in  optimizing  live  project  performance  and  user  experience,",
+        "applying  analytical  thinking  and  effective  collaboration  in  a  team-based",
+        "environment.",
+        "THE WEBSITE MAKERS - Java Programming",
+        "May 2024",
+        "Completed a Java development internship at The Website Makers, emphasizing",
+        "core Java, OOP principles, and hands-on application building.",
+        "Engaged  in  coding,  debugging,  and  refining  Java-based  applications,  while",
+        "strengthening  software  engineering  practices  and  logical  problem-solving",
+        "abilities.",
+        "PROJECTS",
+        "A Centralized Platform for Skill Course & Internships-  OneHub",
+        "One  Hub  is  a  centralized  web  platform  designed  to  connect  students  with  skill-",
+        "development  courses,  career  guidance,  and  internship  opportunities.  The  platform",
+        "integrates  verified  course  providers  and  internship  portals  to  streamline  access  to",
+        "essential  resources.  It  allows  users  to  create  personalized  learning  paths  and  track",
+        "their progress in real time. The project aims to bridge the gap between education and",
+        "employability through a single, user-friendly digital solution.",
+        "ACHIEVEMENT",
+        "\"Best Entrepreneurship Idea \"",
+        "Awarded  for outstanding",
+        "contributions of Goat Farming ,",
+        "Mahendra Institute of",
+        "Technology",
+        "ADDITIONAL INFORMATIONS",
+        "Technical Skills: Project Management.",
+        "Languages: English, Tamil",
+        "Certifications:  Advanced Diploma and Python",
+        "Programming (ADPP)  in CSC Institutions"
+      ]
+    }
+  },
+  "github": {
+    "name": "Vishwa N",
+    "profile_completeness": "60%",
+    "profile_completeness_breakdown": {
+      "has_avatar": true,
+      "has_name": true,
+      "has_vcard_details": true
+    },
+    "overall_tech_stacks": [],
+    "repositories": []
+  },
+  "linkedin": {}
+}

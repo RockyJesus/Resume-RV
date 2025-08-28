@@ -1,0 +1,49 @@
+{
+  "timestamp": "2025-08-26T14:54:49.913975",
+  "resume": {
+    "file_path": "E:\\Res_Screening Import\\Res_Screening Aug21\\uploads\\Raja_MOHAMED_M_res.pdf",
+    "text": "RAJA MOHAMED M  \nAspiring Full Stack Developer seeking an internship to gain hands-on experience and contribute to\nimpactful projects in a collaborative, growth-oriented environment. PROFILE \nGained hands-on experience in Core Java,\nfocusing on OOP, multithreading, and\nexception handling. Enhanced debugging\nskills and applied industry best practices\nthrough practical learning and real-world\nprojects.FutoGen(Jan 2025)  Nov 2022 - Present | CGPA:\n8.70 (up to 5th Sem) B.E - Computer Science |  \nMahendra Engineering College,\nNamakkal, India  \nXII & X – CBSE | The Munawara School,\nPudukkottai, India\nXII : July 2021 – Aug 2022 | 62.6%\nX : July 2019 – July 2020 | 64%EDUCATION\nSKILLS\nProgramming Languages:\nJava, JavaScript\nFrontend Technologies:\nReact, HTML, CSS, JavaScript\nTools & Platforms:\nGit, GitHub, VS CodeDatabase Technologies:\nSQL, MYSQL\nCurr ent Learning:\nAdvance React, Spring, DSA\nINTERNSHIPSMINI PROJECT\nDeveloped mini-game websites(Guess My\nNumber, Pig Game, Bankist) using HTML, CSS,\nJavaScript. Websites:\nBuilt Recat projects(Pizza Menu, Steps, Travel List,\nEat-n-Split, UsePopCorn, React Quiz, Word List) to\nstrengthen skills in component-based architecture\nand state management.\nAI-powered browser extension that generates\nprofessional email replies using Spring Boot,\nSpring AI, Gemini API, and React, integrated with\nemail clients like Gmail.Smart Email Assistant:\nACHIEVEMENTS\nSolved over 70+ problems on Leetcode,\ngeeksforgeeks, HackerRank and participated in\nmany Hackathons.Problem Solving:  \nNPTEL - Programming in Java (Elite), Cloud \nComputing (Elite), IOT (Elite + Silver) \nInfosys - Java Foundation Certiﬁcation \nQlik - Business Analytics Certifications:\nACTIVITIES\nA career guidance platform with tech news\nintegration using APIs and MongoDB; contributed\nto UI using React.Built CareerHub in a 24-hour hackathon:  \nMentored juniors in problem-solving, web\ndevelopment, and Git/GitHub through organized\nbootcamps.Technical Bootcamp Mentor  Back end & F rameworks:\nHibernate, JDBC, JUnit\nSoft Skills:\nCommunication, Problem-Solving, \nTeamwork\nAREAS OF INTEREST:\nJava Full Stack Development, Web Application\nDevelopment, Backend Engineering with Java,\nFrontend Development using React.Phone: +91 9566552541\nEmail: rajamohamedcse@gmail.com\nLinkedIn: Raja Mohamed M\nGitHub: Rajamd07\nLocation: Pudukkottai",
+    "parsed_data": {
+      "name": "RAJA MOHAMED M",
+      "email": "",
+      "phone": "",
+      "experience": [
+        "AREAS OF INTEREST:",
+        "Java Full Stack Development, Web Application",
+        "Development, Backend Engineering with Java,",
+        "Frontend Development using React.Phone: +91 9566552541",
+        "Email: rajamohamedcse@gmail.com",
+        "LinkedIn: Raja Mohamed M",
+        "GitHub: Rajamd07",
+        "Location: Pudukkottai"
+      ],
+      "education": [
+        "SKILLS",
+        "Programming Languages:",
+        "Java, JavaScript",
+        "Frontend Technologies:",
+        "React, HTML, CSS, JavaScript",
+        "Tools & Platforms:",
+        "Git, GitHub, VS CodeDatabase Technologies:",
+        "SQL, MYSQL",
+        "Curr ent Learning:",
+        "Advance React, Spring, DSA",
+        "INTERNSHIPSMINI PROJECT",
+        "Developed mini-game websites(Guess My",
+        "Number, Pig Game, Bankist) using HTML, CSS,",
+        "JavaScript. Websites:"
+      ],
+      "skills": [
+        "Communication",
+        "Problem",
+        "Solving"
+      ],
+      "languages": [],
+      "certifications": []
+    }
+  },
+  "github": {
+    "error": "Failed to scrape GitHub: name 'github_data' is not defined"
+  },
+  "linkedin": {}
+}

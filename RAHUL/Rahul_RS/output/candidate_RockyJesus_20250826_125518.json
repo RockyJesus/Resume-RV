@@ -1,0 +1,199 @@
+{
+  "timestamp": "2025-08-26T12:55:18.134416",
+  "resume": {
+    "file_path": "E:\\Res_Screening Import\\Res_Screening Aug21\\uploads\\VISHWA_N_Resume.pdf",
+    "text": "SSLC                                   2019 - 2020                          \nSPB Matric Hr Sec School\nPercentage - 85.6%\nVISHWA N \nSOFTWARE ENGINEER\n+91 9566967571 217-Pallipalayam 638006 vishwacse2005@gmail.com\nABOUT ME\nA passionate web developer with strong front-end skills in HTML, CSS, JavaScript, React, and Angular,\ncurrently pursuing a B.E. in Computer Science. Experienced through multiple internships and certified in\nPython, with a strong foundation in full-stack development. Recognized for entrepreneurship, with proven\nleadership, technical proficiency, and project management abilities.\nWORK EXPERIENCE\nNAINU STARTUPS - Oracle APEX Developer Intern NOV 2024  -JAN 2025 \nCompleted a 2-month remote internship as an Oracle APEX Developer Intern at\nNAINU STARTUPS, gaining practical experience in building and deploying web\napplications using Oracle APEX.\nContributed to real-world development projects by demonstrating consistency,\nproblem-solving, and effective team collaboration in a remote environment.\nTHE GATEWAY SOFTWARE SOLUTION  - Web Development March 2024\nParticipated in a hands-on web development internship at The Gateway Software\nSolution, utilizing contemporary front-end and back-end tools to support full-stack\ndevelopment.\nPlayed a key role in optimizing live project performance and user experience,\napplying analytical thinking and effective collaboration in a team-based\nenvironment.\nTHE WEBSITE MAKERS - Java Programming May 2024\nCompleted a Java development internship at The Website Makers, emphasizing\ncore Java, OOP principles, and hands-on application building.\nEngaged in coding, debugging, and refining Java-based applications, while\nstrengthening software engineering practices and logical problem-solving\nabilities.\nA Centralized Platform for Skill Course & Internships-  OneHub\nOne Hub is a centralized web platform designed to connect students with skill-\ndevelopment courses, career guidance, and internship opportunities. The platform\nintegrates verified course providers and internship portals to streamline access to\nessential resources. It allows users to create personalized learning paths and track\ntheir progress in real time. The project aims to bridge the gap between education and\nemployability through a single, user-friendly digital solution.EDUCATION\nBE-CSE                             2022 - 2026\nMahendra Institute of Technology\nCGPA - 8.48\nSKILL\nAwarded  for outstanding\ncontributions of Goat Farming ,\nMahendra Institute of\nTechnologyACHIEVEMENT\n HSC                                   2021 - 2022                          \nSPB Matric Hr Sec School\nPercentage - 78.0%\n \nT e c h n i c a l  S k i l l s : Project Management.\nL a n g u a g e s : English, Tamil\nC e r t i f i c a t i o n s :  Advanced Diploma and Python\nProgramming (ADPP)  in CSC Institutions ADDITIONAL INFORMATIONS\n\"Best Entrepreneurship Idea \"LANGUAGES\nHTML/CSS\nC/C++\nJAVA  \nPYTHON\nSQL\nTOOLS & DEVELOPMENTS\nWEB DEVELOPMENT \nORACLE APEX\nFLUTTER FLOW  \nSOFT SKILLS \nCOMMUNICATION\nCRITICAL THINKING  \nADAPTABILITY\nLOGICAL THINKINGPROJECTShttp://www.linkedin.com/in/vishwa-n04",
+    "parsed_data": {
+      "name": "SSLC                                   2019 - 2020",
+      "email": "vishwacse2005@gmail.com",
+      "phone": "+91 9566967571",
+      "experience": [
+        "applying analytical thinking and effective collaboration in a team-based",
+        "environment.",
+        "THE WEBSITE MAKERS - Java Programming May 2024",
+        "Completed a Java development internship at The Website Makers, emphasizing",
+        "core Java, OOP principles, and hands-on application building.",
+        "Engaged in coding, debugging, and refining Java-based applications, while",
+        "strengthening software engineering practices and logical problem-solving",
+        "abilities.",
+        "A Centralized Platform for Skill Course & Internships-  OneHub",
+        "One Hub is a centralized web platform designed to connect students with skill-",
+        "development courses, career guidance, and internship opportunities. The platform",
+        "integrates verified course providers and internship portals to streamline access to",
+        "essential resources. It allows users to create personalized learning paths and track",
+        "their progress in real time. The project aims to bridge the gap between education and"
+      ],
+      "education": [
+        "BE-CSE                             2022 - 2026",
+        "Mahendra Institute of Technology",
+        "CGPA - 8.48",
+        "SKILL",
+        "Awarded  for outstanding",
+        "contributions of Goat Farming ,",
+        "Mahendra Institute of",
+        "TechnologyACHIEVEMENT",
+        "HSC                                   2021 - 2022",
+        "SPB Matric Hr Sec School",
+        "Percentage - 78.0%",
+        "T e c h n i c a l  S k i l l s : Project Management.",
+        "L a n g u a g e s : English, Tamil",
+        "C e r t i f i c a t i o n s :  Advanced Diploma and Python",
+        "Programming (ADPP)  in CSC Institutions ADDITIONAL INFORMATIONS",
+        "\"Best Entrepreneurship Idea \"LANGUAGES",
+        "HTML/CSS",
+        "C/C++",
+        "JAVA",
+        "PYTHON",
+        "SQL",
+        "TOOLS & DEVELOPMENTS",
+        "WEB DEVELOPMENT",
+        "ORACLE APEX",
+        "FLUTTER FLOW"
+      ],
+      "skills": [
+        "COMMUNICATION",
+        "CRITICAL THINKING",
+        "ADAPTABILITY"
+      ],
+      "languages": [],
+      "certifications": [],
+      "summary": "A passionate web developer with strong front-end skills in HTML, CSS, JavaScript, React, and Angular, currently pursuing a B.E. in Computer Science. Experienced through multiple internships and certified in Python, with a strong foundation in full-stack development. Recognized for entrepreneurship, with proven leadership, technical proficiency, and project management abilities. WORK EXPERIENCE NAINU STARTUPS - Oracle APEX Developer Intern NOV 2024  -JAN 2025 Completed a 2-month remote internship as an Oracle APEX Developer Intern at NAINU STARTUPS, gaining practical experience in building and deploying web applications using Oracle APEX. Contributed to real-world development projects by demonstrating consistency, problem-solving, and effective team collaboration in a remote environment. THE GATEWAY SOFTWARE SOLUTION  - Web Development March 2024 Participated in a hands-on web development internship at The Gateway Software Solution, utilizing contemporary front-end and back-end tools to support full-stack development."
+    }
+  },
+  "github": {
+    "username": "RockyJesus",
+    "profile": {
+      "completeness": {
+        "score": 40,
+        "details": {
+          "has_avatar": true,
+          "has_name": true
+        }
+      },
+      "name": "Rahul Raj ",
+      "bio": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/164833025?v=4",
+      "followers": 0,
+      "following": 0,
+      "public_repos": 3,
+      "public_gists": 0,
+      "created_at": "2024-03-25T03:31:21Z",
+      "updated_at": "2025-08-04T08:38:52Z",
+      "company": null,
+      "location": null,
+      "email": null,
+      "blog": "",
+      "hireable": null
+    },
+    "repositories": [
+      {
+        "name": "RESUME_SCREENER",
+        "full_name": "RockyJesus/RESUME_SCREENER",
+        "description": null,
+        "html_url": "https://github.com/RockyJesus/RESUME_SCREENER",
+        "created_at": "2025-08-14T04:03:22Z",
+        "updated_at": "2025-08-18T04:50:41Z",
+        "pushed_at": "2025-08-18T04:50:37Z",
+        "language": "HTML",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "size": 188,
+        "is_fork": false,
+        "archived": false,
+        "topics": [],
+        "quality_score": 35,
+        "quality_metrics": {
+          "has_readme": true,
+          "recent_activity": true
+        }
+      },
+      {
+        "name": "Data-visualisation-",
+        "full_name": "RockyJesus/Data-visualisation-",
+        "description": null,
+        "html_url": "https://github.com/RockyJesus/Data-visualisation-",
+        "created_at": "2024-03-26T06:38:12Z",
+        "updated_at": "2024-08-10T15:24:49Z",
+        "pushed_at": "2024-03-26T06:38:12Z",
+        "language": null,
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "size": 0,
+        "is_fork": false,
+        "archived": false,
+        "topics": [],
+        "quality_score": 0,
+        "quality_metrics": {}
+      },
+      {
+        "name": "Rahul-Raj-",
+        "full_name": "RockyJesus/Rahul-Raj-",
+        "description": null,
+        "html_url": "https://github.com/RockyJesus/Rahul-Raj-",
+        "created_at": "2024-08-10T15:20:08Z",
+        "updated_at": "2024-08-10T15:20:09Z",
+        "pushed_at": "2024-08-10T15:20:09Z",
+        "language": null,
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "size": 0,
+        "is_fork": false,
+        "archived": false,
+        "topics": [],
+        "quality_score": 0,
+        "quality_metrics": {}
+      }
+    ],
+    "languages": [
+      "HTML"
+    ],
+    "activity": {},
+    "stats": {
+      "total_repos": 3,
+      "total_stars": 1,
+      "total_forks": 0,
+      "languages": {
+        "HTML": 1
+      },
+      "repository_quality": {},
+      "avg_stars_per_repo": 0.3333333333333333,
+      "avg_forks_per_repo": 0.0
+    },
+    "analysis": {
+      "profile_completeness": 40,
+      "code_activity": {},
+      "project_quality": {},
+      "top_repositories": [
+        {
+          "name": "Data-visualisation-",
+          "stargazers": 1,
+          "forks": 0,
+          "language": null,
+          "quality_score": 0
+        },
+        {
+          "name": "RESUME_SCREENER",
+          "stargazers": 0,
+          "forks": 0,
+          "language": "HTML",
+          "quality_score": 35
+        },
+        {
+          "name": "Rahul-Raj-",
+          "stargazers": 0,
+          "forks": 0,
+          "language": null,
+          "quality_score": 0
+        }
+      ],
+      "average_repository_quality": 11.67,
+      "language_distribution": {
+        "HTML": 100.0
+      }
+    }
+  },
+  "linkedin": {}
+}
